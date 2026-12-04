@@ -20,8 +20,7 @@ To enter, please complete the entry form at:
 
 ## Categories
 
-The competition has two age categories. The applicant’s age will be their age as of
-Jan. 1, 2027
+The competition has two age categories. The applicant’s age will be their age as of February 20, 2027
 
 - Young Singer: ages 14-18
 - Young Artist: ages 19-26
@@ -39,7 +38,7 @@ Jan. 1, 2027
 ## Criteria
 
 - All participants must be residents of Santa Cruz, Santa Clara, San Benito, or Monterey counties.
-- Must be between 14 and 26 years old on Jan. 1, 2027.
+- Must be between 14 and 26 years old on February 20, 2027.
 - Two pieces to be performed in original languages: 
   1. One Baroque song or aria from the Baroque cantata. 
   2. One song in Romantic style.
